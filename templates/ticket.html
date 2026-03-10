@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticket</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body onload="window.print()">
+
+<div class="ticket">
+
+    <h2>{{ title }}</h2>
+    <hr>
+
+    <p><strong>From:</strong> {{ from_place }}</p>
+    <p><strong>To:</strong> {{ to_place }}</p>
+    <p><strong>Date:</strong> {{ date }}</p>
+    <p><strong>Cost:</strong> ₹{{ cost }}</p>
+
+    <hr>
+
+</div>
+
+</body>
+</html>

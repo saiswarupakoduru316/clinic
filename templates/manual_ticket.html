@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manual Ticket</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Generate Ticket (No Aadhaar)</h2>
+
+    <form action="/manual_generate" method="POST">
+
+        From: <input type="text" name="from" required><br><br>
+        To: <input type="text" name="to" required><br><br>
+
+        <button class="btn" type="submit">Generate Ticket</button>
+
+    </form>
+</div>
+
+</body>
+</html>
